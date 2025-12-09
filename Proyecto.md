@@ -1,1 +1,1 @@
-párrafo
+#Detalles del proyecto
